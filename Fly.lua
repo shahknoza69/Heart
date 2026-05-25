@@ -274,7 +274,7 @@ UICorner_6.BottomRightRadius = UDim.new(0, 4)
 UICorner_6.TopLeftRadius = UDim.new(0, 4)
 UICorner_6.TopRightRadius = UDim.new(0, 4)
 
-scr.Parent = game.Players:WaitForChild('ShahsyALT').PlayerGui
+scr.Parent = game.Players.LocalPlayer.PlayerGui
 main.Parent = scr
 UICorner.Parent = main
 topbar.Parent = main
