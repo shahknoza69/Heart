@@ -1,7 +1,8 @@
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
 
-local horizontalSpeed = 50
+getgenv().horizontalSpeed = getgenv().horizontalSpeed or 50
+
 local flyConnections = {}
 local flyingPlayers = {}
 
@@ -255,8 +256,8 @@ local speed = Instance.new("TextBox")
 speed.CursorPosition = -1
 speed.FontFace = Font.new("rbxasset://fonts/families/GothamSSm.json", Enum.FontWeight.Light, Enum.FontStyle.Normal)
 speed.PlaceholderColor3 = Color3.fromRGB(200, 200, 200)
-speed.PlaceholderText = "(100)"
-speed.Text = "100"
+speed.PlaceholderText = "(50)"
+speed.Text = "50"
 speed.TextColor = BrickColor.new("Ghost grey")
 speed.TextColor3 = Color3.fromRGB(200, 200, 200)
 speed.TextSize = 14
@@ -360,7 +361,6 @@ toggle.MouseButton1Click:Connect(function()
 		mobileFly(Players.LocalPlayer,false)
 	end
 end)
-
 local bind='E'
 local b=Instance.new('TextBox',spd)
 b.Size=UDim2.new(0.7,0,0.7)
@@ -395,6 +395,6 @@ b.FocusLost:Connect(function()
 	bind=b.Text:upper():gsub("%s","")
 end)
 close.MouseButton1Click:Connect(function()
-	scr:Destroy()
-	bind=nil
+    unfly(Players.LocalPlayer)flyi=false
+	scr:Destroy()bind=nil
 end)
