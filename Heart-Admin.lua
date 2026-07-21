@@ -3558,7 +3558,7 @@ for i,f in ipairs(listfiles("songs"))do
 		b.TextScaled=true
 		b.Font=Enum.Font.ArialBold
 		b.TextTransparency=0.2
-		b.Text=string.match(f,"songs/(.+)")
+		b.Text=f
 		local decal=Instance.new('Frame',b)
 		decal.Size=UDim2.new(1,0,0.1)
 		decal.Position=UDim2.new(0,0,1)
